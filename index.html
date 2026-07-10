@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>IPF Newsletter — Archivo</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+  :root{
+    --navy:#05172A;
+    --blue:#2D5C92;
+    --blue-pale:#D3E7F3;
+    --bg:#F4F4F4;
+    --border:#E5E7EB;
+    --text:#374151;
+    --text-dim:#6B7280;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--bg);
+    font-family:'Poppins',Arial,sans-serif;
+    color:var(--text);
+  }
+  .wrap{
+    max-width:900px;
+    margin:0 auto;
+    padding:60px 24px 100px;
+  }
+  header{
+    margin-bottom:48px;
+  }
+  .eyebrow{
+    margin:0 0 10px;
+    font-size:13px;
+    font-weight:600;
+    color:var(--blue);
+    text-transform:uppercase;
+    letter-spacing:1px;
+  }
+  h1{
+    margin:0 0 12px;
+    font-family:'Playfair Display',Georgia,serif;
+    font-size:34px;
+    font-weight:700;
+    color:var(--navy);
+    line-height:1.2;
+  }
+  .lede{
+    margin:0;
+    font-size:15px;
+    color:var(--text-dim);
+    line-height:1.6;
+    max-width:560px;
+  }
+  .list{
+    display:flex;
+    flex-direction:column;
+    gap:16px;
+  }
+  a.card{
+    display:flex;
+    align-items:center;
+    gap:24px;
+    background:#ffffff;
+    border:1px solid var(--border);
+    border-radius:12px;
+    padding:24px 28px;
+    text-decoration:none;
+    color:inherit;
+    box-shadow:0 2px 8px rgba(0,0,0,0.04);
+    transition:border-color .15s ease, box-shadow .15s ease, transform .15s ease;
+  }
+  a.card:hover{
+    border-color:var(--blue);
+    box-shadow:0 6px 16px rgba(45,92,146,0.12);
+    transform:translateY(-1px);
+  }
+  .edition{
+    flex:none;
+    width:76px;
+    height:76px;
+    border-radius:10px;
+    background:var(--navy);
+    color:#ffffff;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    font-family:'Playfair Display',Georgia,serif;
+  }
+  .edition .num{
+    font-size:26px;
+    font-weight:700;
+    line-height:1;
+  }
+  .edition .label{
+    font-family:'Poppins',Arial,sans-serif;
+    font-size:9px;
+    letter-spacing:0.5px;
+    text-transform:uppercase;
+    color:var(--blue-pale);
+    margin-top:4px;
+  }
+  .meta{
+    flex:1;
+    min-width:0;
+  }
+  .date{
+    margin:0 0 4px;
+    font-size:12px;
+    font-weight:600;
+    color:var(--blue);
+    text-transform:uppercase;
+    letter-spacing:0.5px;
+  }
+  .title{
+    margin:0;
+    font-family:'Playfair Display',Georgia,serif;
+    font-size:19px;
+    font-weight:700;
+    color:var(--navy);
+    line-height:1.35;
+  }
+  .arrow{
+    flex:none;
+    font-size:20px;
+    color:var(--blue);
+  }
+  footer{
+    margin-top:56px;
+    font-size:12px;
+    color:var(--text-dim);
+  }
+  @media (max-width:560px){
+    a.card{
+      padding:18px 20px;
+      gap:16px;
+    }
+    .edition{
+      width:56px;
+      height:56px;
+    }
+    .edition .num{font-size:20px;}
+    .title{font-size:16px;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="eyebrow">Institut de Psicologia Forense</p>
+    <h1>Archivo de newsletters</h1>
+    <p class="lede">Índice de plantillas HTML para navegar y previsualizar cada edición del newsletter IPF.</p>
+  </header>
+
+  <div class="list">
+    <a class="card" href="newsletter-4-diciembre-2025.html">
+      <div class="edition"><span class="num">4</span><span class="label">Edición</span></div>
+      <div class="meta">
+        <p class="date">Diciembre 2025</p>
+        <p class="title">Formaciones 2026 del Institut de Psicología Forense</p>
+      </div>
+      <div class="arrow">&#8594;</div>
+    </a>
+
+    <a class="card" href="newsletter-5-febrero-2026.html">
+      <div class="edition"><span class="num">5</span><span class="label">Edición</span></div>
+      <div class="meta">
+        <p class="date">Febrero 2026</p>
+        <p class="title">Psicología Forense en transformación: IA, jurisprudencia y práctica profesional</p>
+      </div>
+      <div class="arrow">&#8594;</div>
+    </a>
+
+    <a class="card" href="newsletter-6-julio-2026.html">
+      <div class="edition"><span class="num">6</span><span class="label">Edición</span></div>
+      <div class="meta">
+        <p class="date">Julio 2026</p>
+        <p class="title">Psicología forense y la prevención de la violencia sexual contra niños, niñas y adolescentes</p>
+      </div>
+      <div class="arrow">&#8594;</div>
+    </a>
+  </div>
+
+  <footer>
+    Archivo local de plantillas — cada tarjeta abre el HTML del newsletter correspondiente.
+  </footer>
+</div>
+</body>
+</html>
